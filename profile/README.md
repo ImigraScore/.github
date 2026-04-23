@@ -1,51 +1,50 @@
 # ImigraScore
-
-> **Strategic Intelligence for EB-2 NIW** | Inteligência Estratégica para EB-2 NIW
-
----
-
-## 🏛️ Institutional Overview
-
-ImigraScore is a structured intelligence platform focused on the analytical evaluation of **EB-2 National Interest Waiver (NIW)** eligibility. We bridge the gap between highly qualified professionals and the complex adjudication logic of U.S. immigration standards.
-
-We operate as a **Strategic Intelligence Layer** that exists prior to legal engagement, ensuring that immigration decisions are made with methodological structure rather than assumptions.
+## Strategic Intelligence for EB-2 National Interest Waiver
 
 ---
 
-## ⚙️ Core Systems
+### Institutional Overview
 
-Our ecosystem is composed of three integrated pillars designed to build authority and clarity:
+ImigraScore is a structured intelligence platform focused on the analytical evaluation of **EB-2 National Interest Waiver (NIW)** eligibility under United States immigration standards. The platform addresses a critical informational gap by providing highly qualified professionals with a methodological understanding of USCIS adjudication logic.
+
+As a **Strategic Intelligence Layer**, ImigraScore operates prior to legal engagement, ensuring that petition strategies are grounded in structural analysis rather than assumptions.
+
+---
+
+### Core Systems
+
+The ImigraScore ecosystem is organized into three integrated pillars designed to establish technical authority and strategic clarity:
 
 | Pillar | Resource | Description |
-|:---:|:---:|:--- |
+|:--- |:--- |:--- |
 | **Technical Core** | [**NIW Framework**](https://github.com/ImigraScore/eb2-niw-framework) | The technical standard and structural methodology for Dhanasar adjudication analysis. |
 | **Knowledge Hub** | [**Knowledge Base**](https://github.com/ImigraScore/niw-knowledge-base) | Analytical layer focused on interpretation, policy updates, and RFE risk mapping. |
 | **Conversion** | [**ImigraScore Platform**](https://imigrascore.us) | Executive evaluation services and strategic strategy reports. |
 
 ---
 
-## 📋 Methodology
+### Methodology
 
-ImigraScore applies a **three-stage diagnostic model** grounded in Matter of Dhanasar (AAO, 2016) and the latest USCIS Policy Guidelines:
+ImigraScore applies a **three-stage diagnostic model** grounded in Matter of Dhanasar (AAO, 2016) and the most recent USCIS Policy Manual updates:
 
-1.  **Structural Eligibility Diagnosis** — Evaluation of technical thresholds (Advanced Degree / Exceptional Ability).
+1.  **Structural Eligibility Diagnosis** — Technical threshold evaluation (Advanced Degree / Exceptional Ability).
 2.  **Strategic Positioning** — Alignment of the proposed endeavor with the three Dhanasar pillars.
-3.  **Executive Strategy Report** — Decision map including the *ImigraScore (0–1000)* and RFE Risk Analysis.
+3.  **Executive Strategy Report** — Decision mapping including the *ImigraScore (0–1000)* and RFE Risk Analysis.
 
 ---
 
-## 🌐 Language & Access
+### Access & Documentation
 
-| Language | Live Site | Framework Documentation |
-|:---:|:---:|:---:|
-| **English** | [imigrascore.us](https://imigrascore.us) | [View Docs](https://imigrascore.github.io/eb2-niw-framework/) |
-| **Português** | [imigrascore.com.br](https://imigrascore.com.br) | [Ver Docs](https://imigrascore.github.io/eb2-niw-framework/) |
+| Language | Official Platform | Technical Documentation |
+|:--- |:--- |:--- |
+| **English** | [imigrascore.us](https://imigrascore.us) | [Technical Framework Docs](https://imigrascore.github.io/eb2-niw-framework/) |
+| **Português** | [imigrascore.com.br](https://imigrascore.com.br) | [Documentação Técnica](https://imigrascore.github.io/eb2-niw-framework/) |
 
 ---
 
-## ⚖️ Disclaimer
+### Disclaimer
 
-**ImigraScore is not a law firm.** We do not provide legal services or legal advice. We are a strategic intelligence and technical orientation platform. Final decisions on any immigration petition rest exclusively with the United States authorities.
+ImigraScore is a strategic intelligence and technical orientation platform. **We are not a law firm.** We do not provide legal services or legal advice. Final decisions on any immigration petition rest exclusively with the competent United States authorities.
 
 ---
 
